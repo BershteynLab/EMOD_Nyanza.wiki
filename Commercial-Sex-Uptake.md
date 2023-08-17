@@ -1,4 +1,4 @@
-The previous event triggers this after the delay to actually initiate sex work.
+[The previous event](Commercial-Sex-(Female)-Delay-to-Uptake) triggers this after the delay to actually initiate sex work.
 
 ```
 {
