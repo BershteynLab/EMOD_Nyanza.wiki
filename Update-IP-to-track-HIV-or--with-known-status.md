@@ -1,3 +1,5 @@
+This code block tracks who has been tested positive for HIV and updates the corresponding Individual Property.
+
 
 ```
 {

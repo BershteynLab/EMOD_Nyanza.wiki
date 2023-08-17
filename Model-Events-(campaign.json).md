@@ -1,7 +1,15 @@
 This is where we document each of the Events in our model. For users of EMOD, this is referred to as the campaign file.
 
-- [Update IP to track HIV+ with known status](Update-IP-to-track-HIV-or--with-known-status) 
-- [Will ever become female sex worker (FSW) in Homa Bay](Will-ever-become-female-sex-worker-(FSW)-in-Homa-Bay) 
+# Event Categories
+Here we group events into categories.
+- [Individual Property Trackers](Trackers)
+- [Sex Work](FSW)
+- [Epidemic seeding](Epidemic-seeding) 
+
+
+# All Events
+Here we list all events, listed by event name. This is intended to be used similar to an index in a book. Intended use: If you are confused by a code block in a campaign file, Ctrl+F and paste the event name of concern to find the corresponding documentation. 
+- [Update IP to track HIV+ with known status](Update-IP-to-track-HIV-or--with-known-status) :heavy_check_mark:
 - [Increase care accessibility](Increase-care-accessibility) 
 - [Consider not dropping (after 2016?)](Consider-not-dropping-(after-2016)) 
 - [Consider not lost forever (after 2016?)](Consider-not-lost-forever-(after-2016)) 
@@ -9,23 +17,24 @@ This is where we document each of the Events in our model. For users of EMOD, th
 - [Consider immediate ART (after 2016?) - Female](Consider-immediate-ART-(after-2016)---Female) 
 - [Consider increased testing uptake (after 2006?)](Consider-increased-testing-uptake-(after-2006)) 
 - [Consider immediate ART (after 2016?) - Male](Consider-immediate-ART-(after-2016)---Male) 
-- [Will ever become female sex worker (FSW) in Kisii](Will-ever-become-female-sex-worker-(FSW)-in-Kisii) 
-- [Will ever become female sex worker (FSW) in Kisumu](Will-ever-become-female-sex-worker-(FSW)-in-Kisumu) 
-- [Will ever become female sex worker (FSW) in Migori](Will-ever-become-female-sex-worker-(FSW)-in-Migori) 
-- [Will ever become female sex worker (FSW) in Nyamira](Will-ever-become-female-sex-worker-(FSW)-in-Nyamira) 
-- [Will ever become female sex worker (FSW) in Siaya](Will-ever-become-female-sex-worker-(FSW)-in-Siaya) 
-- [Commercial Sex (Female): Delay to Uptake](Commercial-Sex-(Female)-Delay-to-Uptake) 
-- [Commercial Sex: Uptake](Commercial-Sex-Uptake) 
-- [Commercial Sex (Female): Delay to Dropout](Commercial-Sex-(Female)-Delay-to-Dropout) 
-- [Commercial Sex: Dropout](Commercial-Sex-Dropout) 
-- [Commercial Sex (Male): FSW client in Homa Bay: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Homa-Bay-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): FSW client in Kisii: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Kisii-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): FSW client in Kisumu: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Kisumu-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): FSW client in Migori: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Migori-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): FSW client in Nyamira: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Nyamira-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): FSW client in Siaya: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Siaya-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) 
-- [Commercial Sex (Male): Delay to Uptake](Commercial-Sex-(Male)-Delay-to-Uptake) 
-- [Commercial Sex (Male): Delay to Dropout](Commercial-Sex-(Male)-Delay-to-Dropout) 
+- [Will ever become female sex worker (FSW) in Homa Bay](Will-ever-become-female-sex-worker-(FSW)-in-Homa-Bay) :heavy_check_mark:
+- [Will ever become female sex worker (FSW) in Kisii](Will-ever-become-female-sex-worker-(FSW)-in-Kisii) :heavy_check_mark:
+- [Will ever become female sex worker (FSW) in Kisumu](Will-ever-become-female-sex-worker-(FSW)-in-Kisumu) :heavy_check_mark:
+- [Will ever become female sex worker (FSW) in Migori](Will-ever-become-female-sex-worker-(FSW)-in-Migori) :heavy_check_mark:
+- [Will ever become female sex worker (FSW) in Nyamira](Will-ever-become-female-sex-worker-(FSW)-in-Nyamira) :heavy_check_mark:
+- [Will ever become female sex worker (FSW) in Siaya](Will-ever-become-female-sex-worker-(FSW)-in-Siaya) :heavy_check_mark:
+- [Commercial Sex (Female): Delay to Uptake](Commercial-Sex-(Female)-Delay-to-Uptake) :heavy_check_mark:
+- [Commercial Sex: Uptake](Commercial-Sex-Uptake) :heavy_check_mark:
+- [Commercial Sex (Female): Delay to Dropout](Commercial-Sex-(Female)-Delay-to-Dropout) :heavy_check_mark:
+- [Commercial Sex: Dropout](Commercial-Sex-Dropout) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Homa Bay: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Homa-Bay-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Kisii: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Kisii-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Kisumu: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Kisumu-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Migori: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Migori-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Nyamira: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Nyamira-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): FSW client in Siaya: at sexual debut, decide if will ever become an FSW client in his lifetime](Commercial-Sex-(Male)-FSW-client-in-Siaya-at-sexual-debut,-decide-if-will-ever-become-an-FSW-client-in-his-lifetime) :heavy_check_mark:
+- [Commercial Sex (Male): Delay to Uptake](Commercial-Sex-(Male)-Delay-to-Uptake) :heavy_check_mark:
+- [Commercial Sex (Male): Delay to Dropout](Commercial-Sex-(Male)-Delay-to-Dropout) :heavy_check_mark:
 - [Epidemic seeding](Epidemic-seeding) 
 - [[HIGH + MEDUIM risk]: STI co-infection for initial post-debut population]([HIGH--or--MEDUIM-risk]-STI-co-infection-for-initial-post-debut-population) 
 - [[LOW risk]: STI co-infection for initial post-debut population]([LOW-risk]-STI-co-infection-for-initial-post-debut-population) 

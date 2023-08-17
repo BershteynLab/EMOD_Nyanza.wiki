@@ -1,3 +1,4 @@
+This event sets the duration which and agent will practice sex work. This duration is #unsourced.
 
 ```
 {

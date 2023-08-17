@@ -1,4 +1,4 @@
-
+The following events set the FSW population in Migori.
 ```
 {
     "Event_Coordinator_Config": {

@@ -1,3 +1,4 @@
+The previous event triggers this after the delay to actually initiate sex work.
 
 ```
 {

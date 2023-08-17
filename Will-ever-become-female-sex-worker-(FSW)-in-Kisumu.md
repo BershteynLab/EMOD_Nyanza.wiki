@@ -1,4 +1,4 @@
-
+The following events set the FSW population in Kisumu.
 ```
 {
     "Event_Coordinator_Config": {

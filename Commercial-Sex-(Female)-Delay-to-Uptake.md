@@ -1,3 +1,4 @@
+This events sets the delay from sexual debut to beginning sex work. This delay period is #unsourced.
 
 ```
 {

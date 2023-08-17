@@ -1,4 +1,4 @@
-
+The following events set the FSW population in Nyamira.
 ```
 {
     "Event_Coordinator_Config": {

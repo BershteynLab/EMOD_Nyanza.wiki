@@ -1,3 +1,4 @@
+The following events set the FSW client population in Kisii. As of 2023-08-16, there is no documented source for the FSW client population size #unsourced.
 
 ```
 {
