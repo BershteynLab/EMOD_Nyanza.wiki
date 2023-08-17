@@ -173,3 +173,4 @@
 * [2] [KAIS 2007 APPENDIX B page 229](http://guidelines.health.go.ke:8000/media/KAIS_2007_Final.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KAIS_2007_Final.pdf)
 * [3] Undocumented
 * [4] [KAIS 2012 page 206](https://stacks.cdc.gov/view/cdc/26189) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KAIS_2012.pdf)
+* [5] [Kenya DHS 2008-2009](https://www.dhsprogram.com/pubs/pdf/FR229/FR229.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/DHS200809.pdf)
