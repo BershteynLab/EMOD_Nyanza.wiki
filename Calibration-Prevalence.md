@@ -165,3 +165,6 @@
 | 162 |   2018 | All        | Both     | [15:50)  |   0.126177   |         1496.79   |      6   |
 | 163 |   2018 | All        | Female   | [15:50)  |   0.166743   |         1047.71   |      6   |
 | 164 |   2018 | All        | Male     | [15:50)  |   0.0825637  |         1045.78   |      6   |
+
+
+* [1] [Kenya 2003 DHS page 223](https://dhsprogram.com/pubs/pdf/fr151/fr151.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KenyaDHS2003.pdf) 
