@@ -1,3 +1,3 @@
 This model was calibrated using an expectation maximization algorithm developed by the Gates Foundation.
-* [Click here to find the parameters which were calibrated.](CalibrationParameters)
+* [Click here to find the parameters which were calibrated.](Calibration-Parameters)
 * [Click here to find the data which the parameters were calibrated to.](CalibrationData)
