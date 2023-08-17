@@ -1,7 +1,7 @@
 Welcome to the EMOD_Nyanza wiki!
 
-[Model Events](Model-Events-(campaign.json))
+* [Model Events](Model-Events-(campaign.json))
 
-[Demographic Data](DemographicData)
+* [Demographic Data](DemographicData)
 
-[Calibration](Calibration)
+* [Calibration](Calibration)
