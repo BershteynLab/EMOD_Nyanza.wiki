@@ -1,0 +1,1 @@
+This is where we document each of the Events in our model. For users of EMOD, this is referred to as the campaign file.
