@@ -171,6 +171,7 @@
 
 * [1] [Kenya 2003 DHS page 223](https://dhsprogram.com/pubs/pdf/fr151/fr151.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KenyaDHS2003.pdf) 
 * [2] [KAIS 2007 APPENDIX B page 229](http://guidelines.health.go.ke:8000/media/KAIS_2007_Final.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KAIS_2007_Final.pdf)
-* [3] Undocumented
+* [3] #unsourced
 * [4] [KAIS 2012 page 206](https://stacks.cdc.gov/view/cdc/26189) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KAIS_2012.pdf)
 * [5] [Kenya DHS 2008-2009](https://www.dhsprogram.com/pubs/pdf/FR229/FR229.pdf) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/DHS200809.pdf)
+* [6] [KenPHIA 2018](https://phia.icap.columbia.edu/kenya-final-report-2018/) [mirror](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.sources/KENPHIA_2018.pdf)
