@@ -1,15 +1,15 @@
 # Calibration Parameters
 
-Parameters sampled by `optim_script.py` during calibration (prior distributions live in `Data/calibration_ingest_form_Nyanza.xlsm`; this table is generated from `Data/parameters.csv` by `.wiki/wiki_scripts/make_parameter_table.py` - do not edit the page by hand).
+Parameters sampled by `optim_script.py` during calibration (calibrated distributions live in `Data/calibration_ingest_form_Nyanza.xlsm`; this table is generated from `Data/parameters.csv` by `.wiki/wiki_scripts/make_parameter_table.py` - do not edit the page by hand).
 
-* **Prior** plots show the sampling distribution used by the optimizer.
-* **Maps to** is the model-input key the value is injected into (via `map_to` in `Data/parameters.csv` or special-cased in `optim_script.py`).
+* **Calibrated distribution** plots show the sampling distribution used by the optimizer.
+* **Maps to** is the model-input key the value is injected into (via `map_to` in `Data/parameters.csv` or special-cased in `optim_script.py`). Where the key lives inside a campaign event, the events containing it are linked below the key.
 
 ## Core transmission
 
 Sets the per-act HIV transmission probability that the epidemic scale depends on.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **LogBaseInfectivity** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/LogBaseInfectivity.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/LogBaseInfectivity.svg) | Per-act transmission probability base rate (stored as log10 during optimization, exponentiated before use). The single most important epidemic-scale parameter; mapped to Base_Infectivity in config.json. | 0.001601 | 0.0001 | 0.004 | `Base_Infectivity` |
 
@@ -17,7 +17,7 @@ Sets the per-act HIV transmission probability that the epidemic scale depends on
 
 Weibull parameters for the age-at-debut distributions (minimum debut age is fixed at 13 in config.json).
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **SexualDebutAgeFemaleWeibullScale** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SexualDebutAgeFemaleWeibullScale.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SexualDebutAgeFemaleWeibullScale.svg) | Scale (near-mean, years) of the Weibull distribution of female age at sexual debut. Data: DHS/KAIS sexual-behaviour surveys (see .sources/). | 16.04 | 15 | 20 | `Sexual_Debut_Age_Female_Weibull_Scale` |
 | **SexualDebutAgeFemaleWeibullHeterogeneity** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SexualDebutAgeFemaleWeibullHeterogeneity.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SexualDebutAgeFemaleWeibullHeterogeneity.svg) | Heterogeneity (individual variation) parameter of the female sexual-debut Weibull distribution. | 0.08591 | 0.04 | 0.4 | `Sexual_Debut_Age_Female_Weibull_Heterogeneity` |
@@ -28,19 +28,19 @@ Weibull parameters for the age-at-debut distributions (minimum debut age is fixe
 
 Partnership formation rate constants and the male-to-female per-act infectivity multipliers by age band.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **TrnsFormRate** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsFormRate.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsFormRate.svg) | Formation rate constant for TRANSITORY (short, non-marital) partnerships, per day. Data-informed range spans ~1/2 year to ~1/5 months. | 0.001363 | 0.000137 | 0.00274 | `Society__KP_Defaults.TRANSITORY.Pair_Formation_Parameters.Formation_Rate_Constant` |
 | **InfmrlFormRate** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/InfmrlFormRate.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/InfmrlFormRate.svg) | Formation rate constant for INFORMAL (transactional, non-commercial) partnerships, per day. | 0.000139 | 9.13e-05 | 0.00274 | `Society__KP_Defaults.INFORMAL.Pair_Formation_Parameters.Formation_Rate_Constant` |
 | **MrtlFormRate** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MrtlFormRate.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MrtlFormRate.svg) | Formation rate constant for MARITAL partnerships, per day. | 5.48e-05 | 5.48e-05 | 0.000274 | `Society__KP_Defaults.MARITAL.Pair_Formation_Parameters.Formation_Rate_Constant` |
-| **MaleToFemaleYoung** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleYoung.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleYoung.svg) | Relative male-to-female per-act infectivity multiplier applied to the two younger age bands. Together with MaleToFemaleOld it builds the three-element Male_To_Female_Relative_Infectivity_Multipliers list [young, young, old] in config.json (see optim_script.py). | 1.149 | 1 | 5 | `` |
-| **MaleToFemaleOld** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleOld.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleOld.svg) | Relative male-to-female per-act infectivity multiplier for the oldest age band. | 1.4 | 1 | 5 | `` |
+| **MaleToFemaleYoung** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleYoung.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleYoung.svg) | Relative male-to-female per-act infectivity multiplier applied to the two younger age bands. Together with MaleToFemaleOld it builds the three-element Male_To_Female_Relative_Infectivity_Multipliers list [young, young, old] in config.json (see optim_script.py). | 1.149 | 1 | 5 | `Male_To_Female_Relative_Infectivity_Multipliers[0:2]` |
+| **MaleToFemaleOld** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleOld.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MaleToFemaleOld.svg) | Relative male-to-female per-act infectivity multiplier for the oldest age band. | 1.4 | 1 | 5 | `Male_To_Female_Relative_Infectivity_Multipliers[2]` |
 
 ## Condom use - defaults (all counties)
 
 Logistic condom-uptake ramps shared by all counties: Mid = midpoint year, Rate = steepness, Max = ceiling probability.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **TrnsCondomMid** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsCondomMid.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsCondomMid.svg) | Calendar year at the midpoint of the logistic ramp for condom-use probability in TRANSITORY partnerships (defaults for all counties). | 1998 | 1990 | 2005 | `Society__KP_Defaults.TRANSITORY.Relationship_Parameters.Condom_Usage_Probability.Mid` |
 | **TrnsCondomRate** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsCondomRate.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/TrnsCondomRate.svg) | Steepness of the condom-uptake ramp for TRANSITORY partnerships. | 1.804 | 0 | 3 | `Society__KP_Defaults.TRANSITORY.Relationship_Parameters.Condom_Usage_Probability.Rate` |
@@ -56,7 +56,7 @@ Logistic condom-uptake ramps shared by all counties: Mid = midpoint year, Rate =
 
 Per-county ceilings that override the default condom-uptake ramps.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **Homa_BayTrnsCondomsMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayTrnsCondomsMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayTrnsCondomsMax.svg) | County override: ceiling of the TRANSITORY condom-uptake ramp in Homa Bay (overrides the county-default TrnsCondomMax). | 0.2338 | 0 | 0.5 | `Society__KP_Homa_Bay.TRANSITORY.Relationship_Parameters.Condom_Usage_Probability.Max` |
 | **Homa_BayInfrmlCondomsMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayInfrmlCondomsMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayInfrmlCondomsMax.svg) | County override: ceiling of the INFORMAL condom-uptake ramp in Homa Bay. | 0.2298 | 0 | 0.4 | `Society__KP_Homa_Bay.INFORMAL.Relationship_Parameters.Condom_Usage_Probability.Max` |
@@ -75,21 +75,21 @@ Per-county ceilings that override the default condom-uptake ramps.
 
 Initial county risk distribution and the male x female risk-assortativity of new partnerships.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
-| **RiskAssortivity** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/RiskAssortivity.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/RiskAssortivity.svg) | Weight on the diagonal of the male x female risk-assortativity weighting matrix: the probability that a new partnership forms within the same risk tier (LOW/MEDIUM/HIGH). The matrix is rebuilt in optim_script.py; see Risk_Assortivity_Overlay.json. | 0.6388 | 0.05 | 0.95 | `` |
-| **Homa_BayLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayLOWRisk.svg) | Fraction of Homa Bay's initial adult population assigned to the LOW risk tier at simulation start; the remainder become MEDIUM (HIGH starts at 0 and is only reached through sex work). Set via Initial_Distribution__KP_Risk_<county> in Accessibility_and_Risk_IP_Overlay.json (see optim_script.py). | 0.557 | 0.5 | 0.95 | `` |
-| **KisiiLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisiiLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisiiLOWRisk.svg) | Fraction of Kisii's initial adult population in the LOW risk tier. | 0.9346 | 0.5 | 0.95 | `` |
-| **KisumuLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisumuLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisumuLOWRisk.svg) | Fraction of Kisumu's initial adult population in the LOW risk tier. | 0.7642 | 0.5 | 0.95 | `` |
-| **MigoriLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MigoriLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MigoriLOWRisk.svg) | Fraction of Migori's initial adult population in the LOW risk tier. | 0.7973 | 0.5 | 0.95 | `` |
-| **NyamiraLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/NyamiraLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/NyamiraLOWRisk.svg) | Fraction of Nyamira's initial adult population in the LOW risk tier. | 0.8994 | 0.5 | 0.95 | `` |
-| **SiayaLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SiayaLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SiayaLOWRisk.svg) | Fraction of Siaya's initial adult population in the LOW risk tier. | 0.7261 | 0.5 | 0.95 | `` |
+| **RiskAssortivity** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/RiskAssortivity.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/RiskAssortivity.svg) | Weight on the diagonal of the male x female risk-assortativity weighting matrix: the probability that a new partnership forms within the same risk tier (LOW/MEDIUM/HIGH). The matrix is rebuilt in optim_script.py; see Risk_Assortivity_Overlay.json. | 0.6388 | 0.05 | 0.95 | `Weighting_Matrix_RowMale_ColumnFemale__KP_RiskAssortivity` |
+| **Homa_BayLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/Homa_BayLOWRisk.svg) | Fraction of Homa Bay's initial adult population assigned to the LOW risk tier at simulation start; the remainder become MEDIUM (HIGH starts at 0 and is only reached through sex work). Set via Initial_Distribution__KP_Risk_<county> in Accessibility_and_Risk_IP_Overlay.json (see optim_script.py). | 0.557 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Homa_Bay` |
+| **KisiiLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisiiLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisiiLOWRisk.svg) | Fraction of Kisii's initial adult population in the LOW risk tier. | 0.9346 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Kisii` |
+| **KisumuLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisumuLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/KisumuLOWRisk.svg) | Fraction of Kisumu's initial adult population in the LOW risk tier. | 0.7642 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Kisumu` |
+| **MigoriLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MigoriLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/MigoriLOWRisk.svg) | Fraction of Migori's initial adult population in the LOW risk tier. | 0.7973 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Migori` |
+| **NyamiraLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/NyamiraLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/NyamiraLOWRisk.svg) | Fraction of Nyamira's initial adult population in the LOW risk tier. | 0.8994 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Nyamira` |
+| **SiayaLOWRisk** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SiayaLOWRisk.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/SiayaLOWRisk.svg) | Fraction of Siaya's initial adult population in the LOW risk tier. | 0.7261 | 0.5 | 0.95 | `Initial_Distribution__KP_Risk_Siaya` |
 
 ## Concurrency
 
 Extra-partner formation probabilities (PrEx*) and maximum simultaneous partnerships (Max*) by partnership type, risk tier, and gender.
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
 | **PrExTrnsMaleLOW** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PrExTrnsMaleLOW.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PrExTrnsMaleLOW.svg) | Probability that a LOW-risk male in a TRANSITORY relationship forms an extra (concurrent) partnership. | 0.3276 | 0 | 0.5 | `Society__KP_Defaults_All_Nodes.TRANSITORY.Concurrency_Parameters.LOW.Prob_Extra_Relationship_Male` |
 | **PrExTrnsMaleMED** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PrExTrnsMaleMED.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PrExTrnsMaleMED.svg) | Probability that a MEDIUM-risk male in a TRANSITORY relationship forms an extra partnership. | 0.6095 | 0 | 0.8 | `Society__KP_Defaults_All_Nodes.TRANSITORY.Concurrency_Parameters.MEDIUM.Prob_Extra_Relationship_Male` |
@@ -114,10 +114,10 @@ Extra-partner formation probabilities (PrEx*) and maximum simultaneous partnersh
 
 Sigmoid ramp parameters for linking diagnosed individuals into pre-ART care and onto ART (see the LinkingToPreART / LinkingToART events in campaign_Nyanza_baseline_202301.json).
 
-| Parameter | Prior | Description | Initial | Min | Max | Maps to |
+| Parameter | Calibrated distribution | Description | Initial | Min | Max | Maps to |
 |---|---|---|---|---|---|---|
-| **PreARTLinkMin** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMin.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMin.svg) | Floor of the sigmoid linking probability into pre-ART care (LinkingToPreART state 0). Injected as Ramp_Min; optim_script.py swaps Min/Max if they are inverted. | 0.4158 | 0 | 1 | `` |
-| **PreARTLinkMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMax.svg) | Ceiling of the sigmoid linking probability into pre-ART care. Injected as Ramp_Max. | 0.735 | 0 | 1 | `` |
-| **PreARTLinkMid** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMid.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMid.svg) | Midpoint year of the sigmoid linking probability into pre-ART care (when linking reaches half of its range). | 2003 | 1995 | 2010 | `Actual_IndividualIntervention_Config__KP_PreART_Link.Ramp_MidYear` |
-| **ARTLinkMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMax.svg) | Ceiling of the sigmoid linking probability onto ART (LinkingToART state 0). Injected as Ramp_Max of the ART-link intervention. | 1 | 0 | 1 | `Actual_IndividualIntervention_Config__KP_ART_Link.Ramp_Max` |
-| **ARTLinkMid** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMid.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMid.svg) | Midpoint year of the sigmoid ART-linking probability. | 2003 | 1995 | 2012 | `Actual_IndividualIntervention_Config__KP_ART_Link.Ramp_MidYear` |
+| **PreARTLinkMin** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMin.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMin.svg) | Floor of the sigmoid linking probability into pre-ART care (LinkingToPreART state 0). Injected as Ramp_Min; optim_script.py swaps Min/Max if they are inverted. | 0.4158 | 0 | 1 | `Actual_IndividualIntervention_Config__KP_PreART_Link.Ramp_Min`<br>[LinkingToPreART: state 0 (Linking probability)](LinkingToPreART-state-0-(Linking-probability)) |
+| **PreARTLinkMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMax.svg) | Ceiling of the sigmoid linking probability into pre-ART care. Injected as Ramp_Max. | 0.735 | 0 | 1 | `Actual_IndividualIntervention_Config__KP_PreART_Link.Ramp_Max`<br>[LinkingToPreART: state 0 (Linking probability)](LinkingToPreART-state-0-(Linking-probability)) |
+| **PreARTLinkMid** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMid.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/PreARTLinkMid.svg) | Midpoint year of the sigmoid linking probability into pre-ART care (when linking reaches half of its range). | 2003 | 1995 | 2010 | `Actual_IndividualIntervention_Config__KP_PreART_Link.Ramp_MidYear`<br>[LinkingToPreART: state 0 (Linking probability)](LinkingToPreART-state-0-(Linking-probability)) |
+| **ARTLinkMax** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMax.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMax.svg) | Ceiling of the sigmoid linking probability onto ART (LinkingToART state 0). Injected as Ramp_Max of the ART-link intervention. | 1 | 0 | 1 | `Actual_IndividualIntervention_Config__KP_ART_Link.Ramp_Max`<br>[LinkingToART: state 0 (Linking probability)](LinkingToART-state-0-(Linking-probability)) |
+| **ARTLinkMid** | [![](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMid.svg)](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/ARTLinkMid.svg) | Midpoint year of the sigmoid ART-linking probability. | 2003 | 1995 | 2012 | `Actual_IndividualIntervention_Config__KP_ART_Link.Ramp_MidYear`<br>[LinkingToART: state 0 (Linking probability)](LinkingToART-state-0-(Linking-probability)) |
