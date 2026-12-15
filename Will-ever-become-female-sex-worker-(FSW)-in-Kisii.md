@@ -1,4 +1,11 @@
-The following events set the FSW population in Kisii.
+# Will ever become female sex worker (FSW) in Kisii
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW population in Kisii. Same mechanism as the Homa Bay event, node 2, lifetime probability 0.1302.
+
+## Campaign JSON
+
 ```
 {
     "Event_Coordinator_Config": {

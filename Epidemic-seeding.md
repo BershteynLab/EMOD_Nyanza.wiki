@@ -1,3 +1,10 @@
+# Epidemic seeding
+
+*Category: [Epidemic seeding](Model-Events-(campaign.json))*
+
+Seeds the epidemic in 1978.38 by infecting 7.5% of HIGH-risk agents (`OutbreakIndividual`, `PrevalenceIncrease`). Both the seeding year (`Start_Year__KP_Seeding_Year`) and coverage (`Demographic_Coverage__KP_Seeding`) are calibration markers, so OptimTool can tune the epidemic's starting size and date.
+
+## Campaign JSON
 
 ```
 {

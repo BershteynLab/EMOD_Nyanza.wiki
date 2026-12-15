@@ -1,3 +1,10 @@
+# Consider immediate ART (after 2016?) - Male
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+MALE counterpart of the treat-all event: newly diagnosed men at `ARTStaging9` go directly onto ART with probability ramping 0.8 -> 0.85 over 2016-2018 (slightly lower than women, reflecting worse male cascade engagement). Same calibration marker.
+
+## Campaign JSON
 
 ```
 {

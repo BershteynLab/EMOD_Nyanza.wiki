@@ -1,3 +1,10 @@
+# HCTTestingLoop: state 1 (HIV rapid diagnostic)
+
+*Category: [HCT testing loop](Model-Events-(campaign.json))*
+
+The test itself: an `HIVRapidHIVDiagnostic` with sensitivity varying versus time since infection and base specificity from the test configuration. Positive -> `ARTStaging9` (where the treat-all events may route directly to ART); negative -> back to the loop delay (`HCTTestingLoop0`).
+
+## Campaign JSON
 
 ```
 {

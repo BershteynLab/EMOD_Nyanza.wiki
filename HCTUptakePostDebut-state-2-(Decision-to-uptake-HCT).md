@@ -1,3 +1,10 @@
+# HCTUptakePostDebut: state 2 (Decision to uptake HCT)
+
+*Category: [HCT uptake after debut](Model-Events-(campaign.json))*
+
+The recurring testing decision for sexually active, accessibility-gated agents: sigmoid in calendar year (Ramp_Min=-0.01, Ramp_MidYear=2006, Ramp_Max=0.15, by sex). Positive -> enters the HCT testing loop; negative -> `HCTUptakePostDebut7`, where the 'Consider increased testing uptake' events may intervene before the loop restarts. The inner intervention is templated by `Actual_IndividualIntervention_Config__KP_HCTUptakePostDebut`.
+
+## Campaign JSON
 
 ```
 {

@@ -1,3 +1,10 @@
+# Mark partners of those in ANC
+
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+Receives `CheckIfANCPartners`: marks the selected partners with `ANCPartners_Flag:Yes` (only if not already flagged), so analyzers can count partners reached through ANC testing.
+
+## Campaign JSON
 
 ```
 {

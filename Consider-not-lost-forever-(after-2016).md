@@ -1,3 +1,10 @@
+# Consider not lost forever (after 2016?)
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+When an agent would become lost-to-follow-up forever (`LostForever9`), this decision rescues them back onto ART (`OnART1`) instead. Probability is 0 before 2016 and 1 from 2016 on: after 2016 nobody becomes permanently lost to follow-up. Templated by the marker `Values__KP__90_90_90_Dont_Get_Lost_to_Follow_Up`.
+
+## Campaign JSON
 
 ```
 {

@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Kisumu
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Ongoing traditional circumcision for Kisumu births: 32.2%.
+
+## Campaign JSON
 
 ```
 {

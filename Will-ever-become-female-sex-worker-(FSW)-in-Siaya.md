@@ -1,4 +1,11 @@
-The following events set the FSW population in Siaya.
+# Will ever become female sex worker (FSW) in Siaya
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW population in Siaya. Same mechanism, node 6, lifetime probability 0.09406.
+
+## Campaign JSON
+
 ```
 {
     "Event_Coordinator_Config": {

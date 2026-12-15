@@ -1,4 +1,11 @@
-The following events set the FSW population in Kisumu.
+# Will ever become female sex worker (FSW) in Kisumu
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW population in Kisumu. Same mechanism, node 3, lifetime probability 0.14982.
+
+## Campaign JSON
+
 ```
 {
     "Event_Coordinator_Config": {

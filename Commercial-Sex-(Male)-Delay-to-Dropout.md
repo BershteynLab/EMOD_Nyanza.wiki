@@ -1,3 +1,10 @@
+# Commercial Sex (Male): Delay to Dropout
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+Male counterpart of the female delay-to-dropout: client 'career' length is uniform between 730 and 10950 days (2-30 years), then `Commercial_Dropout` is broadcast. #unsourced.
+
+## Campaign JSON
 
 ```
 {

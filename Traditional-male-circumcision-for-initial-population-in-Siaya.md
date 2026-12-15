@@ -1,3 +1,10 @@
+# Traditional male circumcision for initial population in Siaya
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Same mechanism for Siaya (node 6): 25.2% traditional circumcision coverage of the initial male population.
+
+## Campaign JSON
 
 ```
 {

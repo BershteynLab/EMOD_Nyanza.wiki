@@ -1,3 +1,10 @@
+# Mark index partners
+
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+Receives `CheckIfNewIndexPartners`: marks partners with `NewIndexPartners_Flag:Yes` (if not already flagged) so index-testing reach can be measured.
+
+## Campaign JSON
 
 ```
 {

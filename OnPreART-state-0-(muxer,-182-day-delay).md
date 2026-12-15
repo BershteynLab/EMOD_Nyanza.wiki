@@ -1,3 +1,10 @@
+# OnPreART: state 0 (muxer, 182-day delay)
+
+*Category: [Pre-ART](Model-Events-(campaign.json))*
+
+Muxed 182-day (6-month) delay representing time spent enrolled in pre-ART care before the next decision, then broadcasts `OnPreART1`.
+
+## Campaign JSON
 
 ```
 {

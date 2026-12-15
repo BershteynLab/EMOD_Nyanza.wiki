@@ -1,3 +1,10 @@
+# ANC/PMTCT: Less Effective PMTCT (sdNVP)
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+Applies the legacy single-dose nevirapine PMTCT regimen: `PMTCT` intervention with efficacy 0.66 against mother-to-child transmission.
+
+## Campaign JSON
 
 ```
 {

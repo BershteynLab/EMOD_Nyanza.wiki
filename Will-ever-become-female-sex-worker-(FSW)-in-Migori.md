@@ -1,4 +1,11 @@
-The following events set the FSW population in Migori.
+# Will ever become female sex worker (FSW) in Migori
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW population in Migori. Same mechanism, node 4, lifetime probability 0.09936.
+
+## Campaign JSON
+
 ```
 {
     "Event_Coordinator_Config": {

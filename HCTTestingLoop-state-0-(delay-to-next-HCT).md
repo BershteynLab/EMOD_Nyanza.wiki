@@ -1,3 +1,10 @@
+# HCTTestingLoop: state 0 (delay to next HCT)
+
+*Category: [HCT testing loop](Model-Events-(campaign.json))*
+
+The waiting state of the annual-ish testing loop: a muxed exponential delay with mean 730 days (2 years) between testing episodes, then broadcasts `HCTTestingLoop1`. The muxer cancels pending re-tests once the agent enters treatment.
+
+## Campaign JSON
 
 ```
 {

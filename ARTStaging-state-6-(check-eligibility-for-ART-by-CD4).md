@@ -1,3 +1,10 @@
+# ARTStaging: state 6 (check eligibility for ART by CD4)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+CD4-based eligibility: patients with CD4 below the treatment threshold go to ART linking (`LinkingToART0`); the rest start pre-ART (WHO 2013-era guidelines) via `LinkingToPreART0`.
+
+## Campaign JSON
 
 ```
 {

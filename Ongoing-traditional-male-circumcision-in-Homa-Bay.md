@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Homa Bay
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Applies the same county-specific traditional-circumcision probability (24.9% in Homa Bay) to every male agent as it is born (`Births` trigger), so the practice continues at constant prevalence throughout the simulation.
+
+## Campaign JSON
 
 ```
 {

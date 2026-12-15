@@ -1,3 +1,10 @@
+# ARTStaging: state 2 (Muxer to make sure only one entry per DT)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+A 1-day muxed delay that guarantees only one staging episode per diagnostic test, preventing double-entry when several pathways fire the same trigger. Then broadcasts `ARTStaging3`.
+
+## Campaign JSON
 
 ```
 {

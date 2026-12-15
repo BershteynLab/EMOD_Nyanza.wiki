@@ -1,3 +1,10 @@
+# Consider not dropping (after 2016?)
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+After an agent drops out of ART (`HCTUptakePostDebut8`), this decision sends them straight back onto ART (`OnART1`) instead of out of care. The probability is 0 until 2016, then ramps 0.825 -> 0.9 over 2016-2019, representing the 90-90-90 push to retain people in treatment. The values are templated by the calibration marker `Values__KP__90_90_90_Dont_Drop_Out_of_ART`.
+
+## Campaign JSON
 
 ```
 {

@@ -1,3 +1,10 @@
+# OnART: state 1 (run AntiretroviralTherapy)
+
+*Category: [ART](Model-Events-(campaign.json))*
+
+Applies the `AntiretroviralTherapy` intervention (`ART_Is_Active_Against_Mortality_And_Transmission=1`): suppresses viral load, reducing both mortality and infectiousness. The ART efficacy and viral-setpoint values live in config.json.
+
+## Campaign JSON
 
 ```
 {

@@ -1,3 +1,10 @@
+# HCTUptakeAtDebut: state 0 (decision, sigmoid by year and sex)
+
+*Category: [HCT uptake at debut](Model-Events-(campaign.json))*
+
+At sexual debut (`STIDebut`), accessibility-gated (`Accessibility:Yes`) agents decide whether to test immediately. The probability follows a sigmoid in calendar year (Ramp_Min=-0.005, Ramp_MidYear=2005, Ramp_Max=0.05, differentiated by sex): essentially nobody tests at debut in the 1990s, rising to ~5% by the mid-2000s. Positive -> straight into the testing loop (`HCTTestingLoop1`); negative -> the post-debut re-decision loop (`HCTUptakePostDebut1`).
+
+## Campaign JSON
 
 ```
 {

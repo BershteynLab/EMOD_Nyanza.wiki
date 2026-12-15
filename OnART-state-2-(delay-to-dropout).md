@@ -1,3 +1,10 @@
+# OnART: state 2 (delay to dropout)
+
+*Category: [ART](Model-Events-(campaign.json))*
+
+Models time on treatment: exponential delay with mean 3650 days (10 years) before an ART dropout event (`OnART3`) fires. The muxer cancels the pending dropout if the agent's status changes.
+
+## Campaign JSON
 
 ```
 {

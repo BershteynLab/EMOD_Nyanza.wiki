@@ -1,3 +1,10 @@
+# Mark those at the facility
+
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+Marks every agent who shows up for a test (`HCTTestingLoop1`) with `Facility_Flag:Yes` (if not already flagged), identifying the population physically present at a health facility for facility-based intervention analyzers.
+
+## Campaign JSON
 
 ```
 {

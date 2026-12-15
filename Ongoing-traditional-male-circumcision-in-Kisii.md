@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Kisii
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Ongoing traditional circumcision for Kisii births: 94.8%.
+
+## Campaign JSON
 
 ```
 {

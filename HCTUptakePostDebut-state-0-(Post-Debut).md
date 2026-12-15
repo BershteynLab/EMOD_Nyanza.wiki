@@ -1,3 +1,10 @@
+# HCTUptakePostDebut: state 0 (Post-Debut?)
+
+*Category: [HCT uptake after debut](Model-Events-(campaign.json))*
+
+Gate that checks whether the agent is sexually active (post-debut). Agents that are post-debut advance to `HCTUptakePostDebut1`; pre-debut agents stay parked here until the trigger fires again.
+
+## Campaign JSON
 
 ```
 {

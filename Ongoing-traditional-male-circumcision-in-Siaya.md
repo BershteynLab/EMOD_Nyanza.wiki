@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Siaya
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Ongoing traditional circumcision for Siaya births: 25.2%.
+
+## Campaign JSON
 
 ```
 {

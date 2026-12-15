@@ -1,3 +1,10 @@
+# LinkingToART: state 0 (Linking probability)
+
+*Category: [ART linking](Model-Events-(campaign.json))*
+
+Whether an ART-eligible patient successfully links onto treatment: sigmoid in calendar year with Ramp_Max=0.973 and Ramp_MidYear=2000.4 (the calibrated `ARTLink*` parameters are injected here). Success -> `OnART0`; failure -> lost-to-follow-up re-entry (`HCTUptakePostDebut3`).
+
+## Campaign JSON
 
 ```
 {

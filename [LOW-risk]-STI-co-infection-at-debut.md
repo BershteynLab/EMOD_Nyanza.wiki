@@ -1,3 +1,10 @@
+# [LOW risk]: STI co-infection at debut
+
+*Category: [STI co-infection](Model-Events-(campaign.json))*
+
+LOW-risk agents co-infected at debut with probability 10%. Closes the `STI CO-INFECTION` block.
+
+## Campaign JSON
 
 ```
 {

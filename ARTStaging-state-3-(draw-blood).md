@@ -1,3 +1,10 @@
+# ARTStaging: state 3 (draw blood)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+Simulates the blood draw for CD4 testing; on completion advances to the eligibility check (`ARTStaging4`).
+
+## Campaign JSON
 
 ```
 {

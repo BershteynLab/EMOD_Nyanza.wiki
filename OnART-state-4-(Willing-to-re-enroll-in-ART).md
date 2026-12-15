@@ -1,3 +1,10 @@
+# OnART: state 4 (Willing to re-enroll in ART?)
+
+*Category: [ART](Model-Events-(campaign.json))*
+
+After dropping out, the agent either re-enters the testing/uptake loop and can re-enroll (`HCTUptakePostDebut8`, current probability 1) or becomes permanently lost (`LostForever9`, current probability 0). Kept as a choice point so calibration can reintroduce permanent dropout. Closes the ART block.
+
+## Campaign JSON
 
 ```
 {

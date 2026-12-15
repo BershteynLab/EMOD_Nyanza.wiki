@@ -1,3 +1,10 @@
+# ANC/PMTCT: Uptake of Diagnostic Testing at ANC
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+When a woman reaches 12 weeks pregnant (`TwelveWeeksPregnant`), she accepts HIV testing at antenatal care with piecewise-by-year probability: 0 in 1990, ~0.09 in 2000, then a steep scale-up to 0.98 by 2011, matching the national PMTCT program rollout. Acceptance -> `Needs_PMTCT_Diagnostic_Test`.
+
+## Campaign JSON
 
 ```
 {

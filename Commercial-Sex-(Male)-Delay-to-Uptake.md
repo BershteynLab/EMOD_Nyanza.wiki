@@ -1,3 +1,10 @@
+# Commercial Sex (Male): Delay to Uptake
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+Male counterpart of the female delay-to-uptake: chosen males wait a uniform-random delay of up to 3650 days (10 years) after debut before broadcasting `Commercial_Uptake` (clients patronize sex work longer/later than FSWs enter it). #unsourced.
+
+## Campaign JSON
 
 ```
 {

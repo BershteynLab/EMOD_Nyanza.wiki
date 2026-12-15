@@ -1,4 +1,10 @@
-This event sets the duration which and agent will practice sex work. This duration is #unsourced.
+# Commercial Sex (Female): Delay to Dropout
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+This event sets the duration for which an agent will practice sex work. This duration is #unsourced. Drawn from a Weibull distribution; when the delay expires the event broadcasts `Commercial_Dropout`.
+
+## Campaign JSON
 
 ```
 {

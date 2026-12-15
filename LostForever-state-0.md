@@ -1,3 +1,10 @@
+# LostForever: state 0
+
+*Category: [Lost forever](Model-Events-(campaign.json))*
+
+Terminal care state: sets `InterventionStatus:LostForever` and broadcasts `LTFU0`. Almost every cascade intervention lists `LostForever` as a disqualifying property, so these agents exit the care cascade for good (but remain infectious).
+
+## Campaign JSON
 
 ```
 {

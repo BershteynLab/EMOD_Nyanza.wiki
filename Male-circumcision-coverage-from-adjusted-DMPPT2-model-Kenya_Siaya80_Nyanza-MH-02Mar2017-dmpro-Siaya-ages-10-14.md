@@ -1,3 +1,10 @@
+# Male circumcision coverage from adjusted DMPPT2 model Kenya_Siaya80_Nyanza MH 02Mar2017 dmpro: Siaya ages 10-14
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+VMMC scale-up for Siaya (node 6) males aged 10-14, 2008 onward.
+
+## Campaign JSON
 
 ```
 {

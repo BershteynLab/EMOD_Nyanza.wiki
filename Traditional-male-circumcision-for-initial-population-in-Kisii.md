@@ -1,3 +1,10 @@
+# Traditional male circumcision for initial population in Kisii
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Same mechanism for Kisii (node 2): 94.8% traditional circumcision coverage of the initial male population (Kisii has near-universal traditional circumcision, unlike the lakeside counties).
+
+## Campaign JSON
 
 ```
 {

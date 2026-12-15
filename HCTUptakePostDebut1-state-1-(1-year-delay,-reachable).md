@@ -1,3 +1,10 @@
+# HCTUptakePostDebut1: state 1 (1-year delay, reachable)
+
+*Category: [HCT uptake after debut](Model-Events-(campaign.json))*
+
+A muxed delay (exponential, mean 730 days = 2 years) before the agent re-considers testing. The muxer makes the delay 'reachable': if the agent enters another cascade state meanwhile, the pending re-decision is cancelled. Then broadcasts `HCTUptakePostDebut2`.
+
+## Campaign JSON
 
 ```
 {

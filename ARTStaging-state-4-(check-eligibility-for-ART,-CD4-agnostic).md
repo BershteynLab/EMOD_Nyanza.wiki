@@ -1,3 +1,10 @@
+# ARTStaging: state 4 (check eligibility for ART, CD4 agnostic)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+Pre-2010-style eligibility check that ignores CD4 (all symptomatic/low-CD4 patients eligible): eligible -> `LinkingToART0`; not yet eligible -> `ARTStaging5` (return later for CD4-based assessment).
+
+## Campaign JSON
 
 ```
 {

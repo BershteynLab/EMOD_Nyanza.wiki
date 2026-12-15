@@ -1,3 +1,10 @@
+# TestingOnSymptomatic: state 0 (Presentation probability)
+
+*Category: [Symptomatic testing](Model-Events-(campaign.json))*
+
+Opportunistic testing of symptomatic disease: when an untreated agent becomes newly symptomatic (`NewlySymptomatic`), they present for care with piecewise-by-year probability (0.09 in 1990 rising to 0.65 from 2011). Presenters go to the diagnostic test (`ARTStaging0`); non-presenters skip to `ARTStaging8` (remain undiagnosed).
+
+## Campaign JSON
 
 ```
 {

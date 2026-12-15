@@ -1,4 +1,10 @@
-[The previous event](Commercial-Sex-(Female)-Delay-to-Uptake) triggers this after the delay to actually initiate sex work.
+# Commercial Sex: Uptake
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The previous event triggers this after the delay to actually initiate sex work: the agent's `Risk` property is set to `HIGH`, which raises partner formation rates, concurrency, and STI co-infection status.
+
+## Campaign JSON
 
 ```
 {

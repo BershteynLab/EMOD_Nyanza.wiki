@@ -1,3 +1,10 @@
+# Flag new HIV-positive patients' partners
+
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+Index-testing support: when an agent starts ART (`OnART1`), select up to 2 current partners (longest relationship) and broadcast `CheckIfNewIndexPartners`, modeling partner notification at treatment initiation.
+
+## Campaign JSON
 
 ```
 {

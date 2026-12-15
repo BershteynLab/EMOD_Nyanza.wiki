@@ -1,3 +1,10 @@
+# HCTUptakePostDebut: state 3 (From LTFU or ART dropout back into HCT uptake loop)
+
+*Category: [HCT uptake after debut](Model-Events-(campaign.json))*
+
+Re-entry point for agents who dropped out of ART (`HCTUptakePostDebut3`) or were lost to follow-up from pre-ART/staging (`HCTUptakePostDebut9`): they are returned to the post-debut uptake loop and will re-decide whether to test.
+
+## Campaign JSON
 
 ```
 {

@@ -1,4 +1,11 @@
-The following events set the FSW population in Nyamira.
+# Will ever become female sex worker (FSW) in Nyamira
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW population in Nyamira. Same mechanism, node 5, lifetime probability 0.05192.
+
+## Campaign JSON
+
 ```
 {
     "Event_Coordinator_Config": {

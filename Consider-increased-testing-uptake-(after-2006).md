@@ -1,3 +1,10 @@
+# Consider increased testing uptake (after 2006?)
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+MALE counterpart of 'Consider increased testing uptake (after 2009?)'. Men exiting the post-debut uptake loop (`HCTUptakePostDebut7`) are pushed into the HCT testing loop with probability 0 from 2007 onward at 0.5. The earlier start and lower ceiling reflect earlier male-testing campaigns. Same calibration marker as the female arm.
+
+## Campaign JSON
 
 ```
 {

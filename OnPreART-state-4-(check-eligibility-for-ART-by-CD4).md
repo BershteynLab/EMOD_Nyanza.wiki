@@ -1,3 +1,10 @@
+# OnPreART: state 4 (check eligibility for ART by CD4)
+
+*Category: [Pre-ART](Model-Events-(campaign.json))*
+
+CD4-based eligibility for pre-ART patients: eligible -> `OnART0`; still not eligible -> loop back into pre-ART care (`OnPreART0`) for another 6-month cycle.
+
+## Campaign JSON
 
 ```
 {

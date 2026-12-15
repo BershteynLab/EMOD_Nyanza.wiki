@@ -1,3 +1,10 @@
+# TestingOnChild6w: state 0 (Presentation probability)
+
+*Category: [Child 6-week testing](Model-Events-(campaign.json))*
+
+Early Infant Diagnosis: at 6 weeks of age (`SixWeeksOld`), infants of HIV-positive mothers present for DNA-PCR testing with piecewise probability (0 in 2004 rising to 0.3365 by 2009, then held). Presenters go to the diagnostic test (`ARTStaging0`); the rest remain undiagnosed until other pathways catch them.
+
+## Campaign JSON
 
 ```
 {

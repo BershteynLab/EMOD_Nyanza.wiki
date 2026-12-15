@@ -1,3 +1,10 @@
+# Traditional male circumcision for initial population in Kisumu
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Same mechanism for Kisumu (node 3): 32.2% traditional circumcision coverage of the initial male population.
+
+## Campaign JSON
 
 ```
 {

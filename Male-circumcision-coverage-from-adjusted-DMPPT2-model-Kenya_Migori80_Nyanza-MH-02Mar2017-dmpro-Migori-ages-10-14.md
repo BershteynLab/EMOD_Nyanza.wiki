@@ -1,3 +1,10 @@
+# Male circumcision coverage from adjusted DMPPT2 model Kenya_Migori80_Nyanza MH 02Mar2017 dmpro: Migori ages 10-14
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+VMMC scale-up for Migori (node 4) males aged 10-14, 2008 onward.
+
+## Campaign JSON
 
 ```
 {

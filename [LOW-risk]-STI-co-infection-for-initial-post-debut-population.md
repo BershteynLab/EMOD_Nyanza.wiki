@@ -1,3 +1,10 @@
+# [LOW risk]: STI co-infection for initial post-debut population
+
+*Category: [STI co-infection](Model-Events-(campaign.json))*
+
+Same as the HIGH/MEDIUM event but for the LOW-risk initial population: 10% co-infected at start. Templated by `Demographic_Coverage__KP_STI_Coinfection_LOW_Risk`.
+
+## Campaign JSON
 
 ```
 {

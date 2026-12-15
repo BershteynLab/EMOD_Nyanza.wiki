@@ -1,3 +1,10 @@
+# ANC/PMTCT: Combination Option A or B?
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+Among women receiving combination prophylaxis, chooses Option A (`Needs_Option_A`) vs Option B (`Needs_Option_B`). The time-value map switches to 100% Option B from 2013.249, when Kenya adopted Option B nationally.
+
+## Campaign JSON
 
 ```
 {

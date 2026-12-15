@@ -1,3 +1,10 @@
+# ANC/PMTCT: Diagnostic Test (HIV rapid diagnostic)
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+The rapid diagnostic test performed at ANC for women who accepted testing. Positive -> `HIV_Positive_at_ANC` (which also sets `Known_Positive` via the tracker event); negative -> she returns to the normal testing loops.
+
+## Campaign JSON
 
 ```
 {

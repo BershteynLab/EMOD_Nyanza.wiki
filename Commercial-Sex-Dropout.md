@@ -1,4 +1,10 @@
-The previous event triggers this after the delay to actually end sex work.
+# Commercial Sex: Dropout
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The previous event triggers this after the delay to actually end sex work: the agent's `Risk` property is downgraded from `HIGH` to `MEDIUM` (not `LOW`, since sex-work history keeps risk elevated).
+
+## Campaign JSON
 
 ```
 {

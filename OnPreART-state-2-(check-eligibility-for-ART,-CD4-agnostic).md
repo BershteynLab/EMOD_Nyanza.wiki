@@ -1,3 +1,10 @@
+# OnPreART: state 2 (check eligibility for ART, CD4 agnostic)
+
+*Category: [Pre-ART](Model-Events-(campaign.json))*
+
+CD4-agnostic eligibility check for pre-ART patients: eligible -> ART linking (`OnART0`); not eligible -> blood draw for CD4 (`OnPreART3`).
+
+## Campaign JSON
 
 ```
 {

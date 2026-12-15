@@ -1,3 +1,10 @@
+# Increase care accessibility
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+Slowly grants `Accessibility:Yes` to the whole population between 2010 and 2012 (coverage ramps 0.8 -> 0.9 -> 1.0, updated monthly). Agents born without the intervention start as `Accessibility:No` (the other 20%); this event brings everyone into care-accessible status over time. Accessibility gates entry to the HCT uptake decisions (`HCTUptakeAtDebut` and `HCTUptakePostDebut` state 2 both require `Accessibility:Yes`).
+
+## Campaign JSON
 
 ```
 {

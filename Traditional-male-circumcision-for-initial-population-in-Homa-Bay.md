@@ -1,3 +1,10 @@
+# Traditional male circumcision for initial population in Homa Bay
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+At the simulation start (1975, before the VMMC program), circumcises 24.9% of the initial male population in Homa Bay (node 1) via a lifetime random choice (`WillReceiveTraditionalMaleCircumcision`). Traditional circumcision is modeled as less effective than medical circumcision.
+
+## Campaign JSON
 
 ```
 {

@@ -1,3 +1,10 @@
+# ART Staging: state 0 (HIV rapid diagnostic)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+The confirmatory rapid diagnostic at the head of the ART cascade, reached from symptomatic presentation, EID, or the treat-all pathway. Positive -> `ARTStaging1` (also sets `Known_Positive`); negative -> back to the testing loops.
+
+## Campaign JSON
 
 ```
 {

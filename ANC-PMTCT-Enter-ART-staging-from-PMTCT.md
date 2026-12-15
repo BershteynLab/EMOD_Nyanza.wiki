@@ -1,3 +1,10 @@
+# ANC/PMTCT: Enter ART staging from PMTCT?
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+Whether an ANC-diagnosed positive woman is enrolled into ART staging (`ARTStaging1`) rather than receiving only PMTCT. Piecewise-by-year probability rising from ~0.02 (2000) to ~0.9 (2016), reflecting the shift from PMTCT-only care to lifelong ART for pregnant women (PMTCT+ / Option B+).
+
+## Campaign JSON
 
 ```
 {

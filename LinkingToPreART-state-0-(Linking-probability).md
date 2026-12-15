@@ -1,3 +1,10 @@
+# LinkingToPreART: state 0 (Linking probability)
+
+*Category: [Pre-ART linking](Model-Events-(campaign.json))*
+
+Whether an eligible-but-not-yet-treatment patient successfully links into pre-ART care: sigmoid in calendar year with Ramp_Min=0.466, Ramp_MidYear=2005.2, Ramp_Max=0.717 (these literal values are the calibrated `PreARTLink*` parameters injected via the campaign template). Success -> `OnPreART0`; failure -> lost-to-follow-up re-entry (`HCTUptakePostDebut9`).
+
+## Campaign JSON
 
 ```
 {

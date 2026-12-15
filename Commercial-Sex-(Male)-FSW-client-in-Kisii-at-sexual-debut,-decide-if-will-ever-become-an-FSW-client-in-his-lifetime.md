@@ -1,4 +1,10 @@
-The following events set the FSW client population in Kisii. As of 2023-08-16, there is no documented source for the FSW client population size #unsourced.
+# Commercial Sex (Male): FSW client in Kisii: at sexual debut, decide if will ever become an FSW client in his lifetime
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW client population in Kisii. #unsourced. Same mechanism, node 2, lifetime probability 0.2035.
+
+## Campaign JSON
 
 ```
 {

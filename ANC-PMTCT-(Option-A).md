@@ -1,3 +1,10 @@
+# ANC/PMTCT (Option A)
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+PMTCT Option A (maternal zidovudine + infant nevirapine): `PMTCT` intervention with efficacy 0.9.
+
+## Campaign JSON
 
 ```
 {

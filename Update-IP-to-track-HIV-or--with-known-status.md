@@ -1,5 +1,10 @@
-This code block tracks who has been tested positive for HIV and updates the corresponding Individual Property.
+# Update IP to track HIV+ with known status
 
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+This code block tracks who has been tested positive for HIV and updates the corresponding Individual Property. Whenever an agent reaches any known-positive state (`Refer_to_ART`, `ARTStaging9`, `HIV_Positive_at_ANC`, `ARTStaging1`, `OnART1`), the `Known_Positive` property is set to `True`. This property is used by analyzers to distinguish people who know their status from those who do not.
+
+## Campaign JSON
 
 ```
 {

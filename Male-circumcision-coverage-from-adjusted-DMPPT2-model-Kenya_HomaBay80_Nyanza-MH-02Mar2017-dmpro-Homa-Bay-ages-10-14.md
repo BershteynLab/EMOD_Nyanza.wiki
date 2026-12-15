@@ -1,3 +1,10 @@
+# Male circumcision coverage from adjusted DMPPT2 model Kenya_HomaBay80_Nyanza MH 02Mar2017 dmpro: Homa Bay ages 10-14
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Medical (VMMC) circumcision scale-up for Homa Bay (node 1) males aged 10-14. A `ReferenceTrackingEventCoordinator` tracks monthly coverage against a time-value map from 2008 onward, applying the `MaleCircumcision` intervention to uncircumcised males as coverage rises. Coverage trajectory is from the adjusted DMPPT2 model (Kenya_HomaBay80_Nyanza MH, 02Mar2017 dmpro).
+
+## Campaign JSON
 
 ```
 {

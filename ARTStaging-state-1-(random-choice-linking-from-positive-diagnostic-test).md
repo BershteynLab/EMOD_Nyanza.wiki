@@ -1,3 +1,10 @@
+# ARTStaging: state 1 (random choice: linking from positive diagnostic test)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+Immediately after a positive diagnosis, the agent either proceeds with staging (`ARTStaging2`, probability 0.837) or is lost before care begins (`HCTUptakePostDebut3`, probability 0.163). Uses `HIVRandomChoice`, whose probabilities can be templated for calibration.
+
+## Campaign JSON
 
 ```
 {

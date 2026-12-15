@@ -1,4 +1,10 @@
-The following events set the FSW client population in Homa Bay. As of 2023-08-16, there is no documented source for the FSW client population size #unsourced.
+# Commercial Sex (Male): FSW client in Homa Bay: at sexual debut, decide if will ever become an FSW client in his lifetime
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+The following events set the FSW client population in Homa Bay. As of 2023-08-16, there is no documented source for the FSW client population size #unsourced. At sexual debut, each male agent in node 1 draws a lifetime decision: with probability 0.063 he enters the male commercial-sex pathway (`Commercial_DelayFromDebutToUptake`).
+
+## Campaign JSON
 
 ```
 {

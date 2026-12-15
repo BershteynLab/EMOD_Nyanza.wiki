@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Migori
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Ongoing traditional circumcision for Migori births: 41%.
+
+## Campaign JSON
 
 ```
 {

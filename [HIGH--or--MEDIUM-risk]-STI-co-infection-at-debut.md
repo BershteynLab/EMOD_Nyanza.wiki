@@ -1,3 +1,10 @@
+# [HIGH + MEDIUM risk]: STI co-infection at debut
+
+*Category: [STI co-infection](Model-Events-(campaign.json))*
+
+For agents reaching sexual debut during the simulation (`STIDebut`): HIGH/MEDIUM-risk agents are co-infected with probability 30%, keeping STI prevalence in the newly-debuting cohort consistent with the initial-population events above.
+
+## Campaign JSON
 
 ```
 {

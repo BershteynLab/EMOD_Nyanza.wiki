@@ -1,3 +1,10 @@
+# HCTUptakePostDebut: HCT Uptake Initialization
+
+*Category: [HCT uptake after debut](Model-Events-(campaign.json))*
+
+One-time 1990 initialization: broadcasts `HCTUptakePostDebut0` to every agent not already in the care cascade, kicking off the post-debut testing-uptake state machine for the initially seeded population.
+
+## Campaign JSON
 
 ```
 {

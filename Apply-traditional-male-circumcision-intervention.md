@@ -1,3 +1,10 @@
+# Apply traditional male circumcision intervention
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+The executor of the circumcision decisions above: when an agent is chosen by `WillReceiveTraditionalMaleCircumcision` or `WillReceiveMedicalMaleCircumcision`, this event applies the actual `MaleCircumcision` intervention (broadcasting `Non_Program_MC`). Closes the MALE CIRCUMCISION block.
+
+## Campaign JSON
 
 ```
 {

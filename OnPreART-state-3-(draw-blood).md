@@ -1,3 +1,10 @@
+# OnPreART: state 3 (draw blood)
+
+*Category: [Pre-ART](Model-Events-(campaign.json))*
+
+Blood draw for pre-ART patients' CD4 count; advances to `OnPreART4`.
+
+## Campaign JSON
 
 ```
 {

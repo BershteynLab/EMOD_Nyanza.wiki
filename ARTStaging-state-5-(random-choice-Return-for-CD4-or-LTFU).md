@@ -1,3 +1,10 @@
+# ARTStaging: state 5 (random choice: Return for CD4 or LTFU)
+
+*Category: [ART staging](Model-Events-(campaign.json))*
+
+Decides whether an not-yet-eligible patient returns for their CD4 result (`ARTStaging6`) or is lost to follow-up (`HCTUptakePostDebut9`). Current probabilities are [1, 0]: everyone returns; the choice point is kept so the LTFU fraction can be reintroduced by calibration.
+
+## Campaign JSON
 
 ```
 {

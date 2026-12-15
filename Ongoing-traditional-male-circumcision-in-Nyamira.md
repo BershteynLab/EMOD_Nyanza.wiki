@@ -1,3 +1,10 @@
+# Ongoing traditional male circumcision in Nyamira
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Ongoing traditional circumcision for Nyamira births: 96.5%.
+
+## Campaign JSON
 
 ```
 {

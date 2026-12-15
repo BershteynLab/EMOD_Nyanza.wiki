@@ -1,4 +1,10 @@
-This events sets the delay from sexual debut to beginning sex work. This delay period is #unsourced.
+# Commercial Sex (Female): Delay to Uptake
+
+*Category: [Sex Work](Model-Events-(campaign.json))*
+
+This event sets the delay from sexual debut to beginning sex work. This delay period is #unsourced. Females chosen by the 'Will ever become FSW' events wait a uniform-random delay of up to 1825 days (5 years) after debut before broadcasting `Commercial_Uptake`.
+
+## Campaign JSON
 
 ```
 {

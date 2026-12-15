@@ -1,3 +1,10 @@
+# Male circumcision coverage from adjusted DMPPT2 model Kenya_Kisumu80_Nyanza MH 02Mar2017 dmpro: Kisumu ages 10-14
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+VMMC scale-up for Kisumu (node 3) males aged 10-14, coverage from the adjusted DMPPT2 Kisumu model, 2008 onward.
+
+## Campaign JSON
 
 ```
 {

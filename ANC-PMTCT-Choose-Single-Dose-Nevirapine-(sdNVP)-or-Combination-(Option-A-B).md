@@ -1,3 +1,10 @@
+# ANC/PMTCT: Choose Single-Dose Nevirapine (sdNVP) or Combination (Option A/B)
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+Regime assignment for ANC-diagnosed women who are not entering staging: a sigmoid in calendar year (midpoint 2008.4) decides between the older, less effective single-dose nevirapine regimen (`Needs_sdNVP_PMTCT`) and combination prophylaxis (`Needs_Combination_PMTCT`), capturing Kenya's 2008-2010 switch in PMTCT guidelines.
+
+## Campaign JSON
 
 ```
 {

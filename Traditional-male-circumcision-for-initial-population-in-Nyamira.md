@@ -1,3 +1,10 @@
+# Traditional male circumcision for initial population in Nyamira
+
+*Category: [Male circumcision](Model-Events-(campaign.json))*
+
+Same mechanism for Nyamira (node 5): 96.5% traditional circumcision coverage of the initial male population.
+
+## Campaign JSON
 
 ```
 {

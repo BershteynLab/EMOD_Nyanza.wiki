@@ -1,3 +1,10 @@
+# Consider immediate ART (after 2016?) - Female
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+Implements the 2016 WHO 'treat all' guideline for women. When a newly diagnosed woman reaches `ARTStaging9`, she is sent directly onto ART (`OnART1`) rather than into CD4-based staging, with probability ramping 0.9 -> 0.95 over 2016-2018. Before 2016 the probability is 0 (staging proceeds by CD4). Templated by `Values__KP__90_90_90_ENROLL_ART_HCT_TESTING_LOOP`.
+
+## Campaign JSON
 
 ```
 {

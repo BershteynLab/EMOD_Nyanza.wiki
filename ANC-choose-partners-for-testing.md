@@ -1,3 +1,10 @@
+# ANC choose partners for testing
+
+*Category: [Individual Property Trackers](Model-Events-(campaign.json))*
+
+Partner-notification support for ANC: when a woman aged 15-40 is tested at ANC (`Needs_PMTCT_Diagnostic_Test`), select up to 2 current partners (prioritizing the longest relationship, minimum 0.05 years) and broadcast `CheckIfANCPartners` to them.
+
+## Campaign JSON
 
 ```
 {

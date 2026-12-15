@@ -1,3 +1,10 @@
+# Consider increased testing uptake (after 2009?)
+
+*Category: [Care cascade policy (90-90-90 era)](Model-Events-(campaign.json))*
+
+FEMALE arm of the expanded-testing push. When a woman finishes the post-debut testing-uptake loop without testing (`HCTUptakePostDebut7`), this decision enrolls her directly into the HCT testing loop (`HCTTestingLoop1`) with probability ramping from 0 (pre-2009) to 0.9 (2019), capturing the scale-up of HIV testing services. Templated by `Values__KP__90_90_90_ENROLL_ART_HCT_UPTAKE_POST_DEBUT`.
+
+## Campaign JSON
 
 ```
 {

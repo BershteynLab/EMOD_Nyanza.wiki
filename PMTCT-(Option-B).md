@@ -1,3 +1,10 @@
+# PMTCT (Option B)
+
+*Category: [ANC and PMTCT](Model-Events-(campaign.json))*
+
+PMTCT Option B (lifelong maternal ART regardless of CD4): `PMTCT` intervention with efficacy 0.96667. Closes the ANC/PMTCT block.
+
+## Campaign JSON
 
 ```
 {

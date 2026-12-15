@@ -1,3 +1,10 @@
+# OnART: state 3 (run ARTDropout)
+
+*Category: [ART](Model-Events-(campaign.json))*
+
+Executes the dropout: the `ARTDropout` intervention stops treatment, so viral load rebounds toward setpoint.
+
+## Campaign JSON
 
 ```
 {
