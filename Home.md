@@ -8,15 +8,15 @@ The full model methodology is described in Bershteyn, Klein, Wenger & Eckhoff, *
 
 The architecture cleanly separates the contact-network module from within-host HIV biology, both built on a generic `Person` object; interventions (condoms, testing, ART) modify factors in either module.
 
-![EMOD-HIV architecture](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/emod-hiv-architecture.png)
+![EMOD-HIV architecture](emod-hiv-architecture.png)
 
 The three relationship types differ in their matrix of partnership age distributions (MOPAD), age gaps, and Weibull-distributed durations — transitory partnerships recruit the youngest individuals with the shortest durations; marital the oldest, with the largest age gaps and longest durations.
 
-![Relationship types: MOPAD and durations](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/relationship-types-mopad.png)
+![Relationship types: MOPAD and durations](relationship-types-mopad.png)
 
 Partnership formation uses the pair formation algorithm (PFA): males queue in a single line, females in age-bin queues; during processing each male samples a partner age bin from his MOPAD-derived conditional distribution.
 
-![Pair formation algorithm](https://github.com/BershteynLab/EMOD_Nyanza/blob/main/.wiki/images/pair-formation-algorithm.png)
+![Pair formation algorithm](pair-formation-algorithm.png)
 
 ## Pages
 
